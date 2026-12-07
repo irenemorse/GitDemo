@@ -1,6 +1,6 @@
 This is a note for DACSS 690R. My name is Irene.
 Adding another line!!!
 
-:)  <3  :|
-
 Teammate typed some stuff here
+
+Hello World!
